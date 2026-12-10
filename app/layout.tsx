@@ -12,6 +12,7 @@ import ElevenLabsWidget from "@/components/ElevenLabsWidget"
 import { AgendaCitaProvider } from "@/components/AgendaCitaContext"
 import AgendaCitaModal from "@/components/AgendaCitaModal"
 import { WhatsAppFormProvider } from "@/components/WhatsAppFormContext"
+import { SITE_URL, canonicalUrl } from "@/lib/site"
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -23,7 +24,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "Reumatólogo en Monterrey | Dr. Hernán Vázquez González",
   description:
-    "Médico reumatólogo certificado en Monterrey con 12 años de experiencia. Especialista en artritis, lupus, fibromialgia y enfermedades autoinmunes. Cédulas 5563127, 7440332, 09076347. Tel. 81 8317 8342.",
+    "Reumatólogo en Monterrey, Dr. Hernán Vázquez González. Atiende artritis, lupus y dolor articular. Consultorios en CARE Medical Hub y Christus Muguerza Sur.",
   keywords: [
     "reumatólogo en Monterrey",
     "reumatólogo Hernán Vázquez González",
@@ -37,9 +38,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Dr. Hernán Vázquez González" }],
   creator: "Dr. Hernán Vázquez González",
-  metadataBase: new URL("https://reumamonterrey.com"),
+  metadataBase: new URL(SITE_URL),
   alternates: {
-    canonical: "https://reumamonterrey.com/",
+    canonical: canonicalUrl("/"),
   },
   openGraph: {
     siteName: "Dr. Hernán Vázquez González — Reumatólogo Monterrey",
@@ -48,7 +49,7 @@ export const metadata: Metadata = {
     title: "Reumatólogo en Monterrey | Dr. Hernán Vázquez González",
     description:
       "Médico reumatólogo certificado en Monterrey. 12 años de experiencia. Artritis, lupus, fibromialgia y más.",
-    url: "https://reumamonterrey.com/",
+    url: canonicalUrl("/"),
   },
   twitter: {
     card: "summary_large_image",

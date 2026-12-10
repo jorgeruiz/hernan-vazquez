@@ -3,16 +3,17 @@ import Link from "next/link"
 import Breadcrumbs from "@/components/Breadcrumbs"
 import BotonAgendar from "@/components/BotonAgendar"
 import WhatsAppCTA from "@/components/WhatsAppCTA"
+import { canonicalUrl } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "Consultorios de Reumatología en Monterrey | Dr. Hernán Vázquez González",
+  title: "Consultorios de Reumatología en Monterrey | Dr. Vázquez",
   description:
     "Dos consultorios de reumatología en Monterrey: Hospital Christus Muguerza Sur (zona sur) y CARE Medical Hub (Balcones de Galerías). Tel. 81 8317 8342.",
   alternates: {
-    canonical: "/consultorios",
+    canonical: canonicalUrl("/consultorios"),
   },
   openGraph: {
-    title: "Consultorios de Reumatología en Monterrey | Dr. Hernán Vázquez González",
+    title: "Consultorios de Reumatología en Monterrey | Dr. Vázquez",
     description:
       "Atención reumatológica en dos ubicaciones: Christus Muguerza Sur y CARE Medical Hub.",
     url: "/consultorios",

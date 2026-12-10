@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import { notFound } from "next/navigation"
 import Breadcrumbs from "@/components/Breadcrumbs"
 import DoctorAuthorBox from "@/components/DoctorAuthorBox"
@@ -6,6 +7,7 @@ import MdxRenderer from "@/components/MdxRenderer"
 import { JsonLd } from "@/components/JsonLd"
 import { buildArticleSchema } from "@/lib/blog-schemas"
 import { getAllSlugs, getPostBySlug } from "@/lib/blog"
+import { canonicalUrl } from "@/lib/site"
 
 const MONTHS = [
   "enero", "febrero", "marzo", "abril", "mayo", "junio",
@@ -34,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${fm.titulo} | Dr. Hernán Vázquez González — Reumatólogo Monterrey`,
     description: fm.extracto,
-    alternates: { canonical: `/blog/${fm.slug}` },
+    alternates: { canonical: canonicalUrl(`/blog/${fm.slug}`) },
     openGraph: {
       title: `${fm.titulo} | Dr. Hernán Vázquez González`,
       description: fm.extracto,
@@ -109,12 +111,12 @@ export default async function BlogPostPage({ params }: Props) {
 
         {/* Back to blog */}
         <div className="mt-10 border-t border-gray-100 pt-8">
-          <a
+          <Link
             href="/blog"
             className="text-primary font-semibold text-sm hover:underline"
           >
             ← Todos los artículos
-          </a>
+          </Link>
         </div>
       </article>
     </>

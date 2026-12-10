@@ -5,18 +5,21 @@ import WhatsAppCTA from "@/components/WhatsAppCTA"
 import BotonAgendar from "@/components/BotonAgendar"
 import { JsonLd } from "@/components/JsonLd"
 import { buildClinicSchema } from "@/lib/internal-schemas"
+import { canonicalUrl } from "@/lib/site"
+
+const CARE_TITLE = "Reumatólogo en CARE Medical Hub | Dr. Hernán Vázquez"
+const CARE_DESCRIPTION =
+  "Consulta de reumatología en CARE Medical Hub (Balcones de Galerías, Monterrey). Dr. Hernán Vázquez González, especialista en artritis y lupus. Agenda cita."
 
 export const metadata: Metadata = {
-  title: "Reumatólogo en CARE Medical Hub, Galerías Monterrey | Dr. Hernán Vázquez González",
-  description:
-    "Consulta de reumatología en CARE Medical Hub, Bolivia 103, Piso 12, Consultorio 14, Balcones de Galerías, Monterrey. Tel. 81 8317 8342.",
+  title: CARE_TITLE,
+  description: CARE_DESCRIPTION,
   alternates: {
-    canonical: "/consultorios/care-medical-hub",
+    canonical: canonicalUrl("/consultorios/care-medical-hub"),
   },
   openGraph: {
-    title: "Reumatólogo en CARE Medical Hub | Dr. Hernán Vázquez González",
-    description:
-      "Consulta de reumatología en CARE Medical Hub, Balcones de Galerías, Monterrey.",
+    title: CARE_TITLE,
+    description: CARE_DESCRIPTION,
     url: "/consultorios/care-medical-hub",
   },
 }
