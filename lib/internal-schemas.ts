@@ -1,6 +1,8 @@
+import { SITE_URL } from "./site"
+
 // JSON-LD schemas for internal pages — separate from lib/schemas.ts (home)
 
-const BASE_URL = "https://reumamonterrey.com"
+const BASE_URL = SITE_URL
 
 const doctorReference = {
   "@type": "Physician",

@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server"
+import { SITE_URL } from "@/lib/site"
 
 const CONTENT = `# Dr. Hernán Vázquez González — Reumatólogo en Monterrey
 
@@ -18,26 +19,26 @@ const CONTENT = `# Dr. Hernán Vázquez González — Reumatólogo en Monterrey
 - Citas: 81 8317 8342
 - WhatsApp: 81 2565 6698
 - Urgencias: 81 2040 5582
-- Web: https://reumamonterrey.com
+- Web: ${SITE_URL}
 
 ## Páginas principales
 
-- Inicio: https://reumamonterrey.com/
-- Dr. Hernán Vázquez González: https://reumamonterrey.com/dr-hernan-vazquez-gonzalez
-- Christus Muguerza Sur: https://reumamonterrey.com/consultorios/christus-muguerza-sur
-- CARE Medical Hub: https://reumamonterrey.com/consultorios/care-medical-hub
-- Consultorios: https://reumamonterrey.com/consultorios
-- Enfermedades: https://reumamonterrey.com/enfermedades
+- Inicio: ${SITE_URL}/
+- Dr. Hernán Vázquez González: ${SITE_URL}/dr-hernan-vazquez-gonzalez
+- Christus Muguerza Sur: ${SITE_URL}/consultorios/christus-muguerza-sur
+- CARE Medical Hub: ${SITE_URL}/consultorios/care-medical-hub
+- Consultorios: ${SITE_URL}/consultorios
+- Enfermedades: ${SITE_URL}/enfermedades
 
 ## Enfermedades que trata
 
-- Artritis reumatoide: https://reumamonterrey.com/enfermedades/artritis-reumatoide
-- Lupus eritematoso sistémico: https://reumamonterrey.com/enfermedades/lupus
-- Fibromialgia: https://reumamonterrey.com/enfermedades/fibromialgia
-- Gota: https://reumamonterrey.com/enfermedades/gota
-- Osteoporosis: https://reumamonterrey.com/enfermedades/osteoporosis
-- Espondilitis anquilosante: https://reumamonterrey.com/enfermedades/espondilitis-anquilosante
-- Artrosis (osteoartritis): https://reumamonterrey.com/enfermedades/artrosis
+- Artritis reumatoide: ${SITE_URL}/enfermedades/artritis-reumatoide
+- Lupus eritematoso sistémico: ${SITE_URL}/enfermedades/lupus
+- Fibromialgia: ${SITE_URL}/enfermedades/fibromialgia
+- Gota: ${SITE_URL}/enfermedades/gota
+- Osteoporosis: ${SITE_URL}/enfermedades/osteoporosis
+- Espondilitis anquilosante: ${SITE_URL}/enfermedades/espondilitis-anquilosante
+- Artrosis (osteoartritis): ${SITE_URL}/enfermedades/artrosis
 
 ## Formación
 

@@ -131,7 +131,7 @@ export default async function Image() {
             fontWeight: 500,
           }}
         >
-          reumamonterrey.com
+          www.reumamonterrey.com
         </p>
       </div>
     ),
