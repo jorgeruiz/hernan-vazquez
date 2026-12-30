@@ -33,8 +33,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return {}
 
   const { frontmatter: fm } = post
+  const title =
+    fm.slug === "reumatologo-en-monterrey"
+      ? "Reumatólogo en Monterrey"
+      : `${fm.titulo} | Dr. Hernán Vázquez González — Reumatólogo Monterrey`
   return {
-    title: `${fm.titulo} | Dr. Hernán Vázquez González — Reumatólogo Monterrey`,
+    title,
     description: fm.extracto,
     alternates: { canonical: canonicalUrl(`/blog/${fm.slug}`) },
     openGraph: {

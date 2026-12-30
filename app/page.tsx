@@ -65,10 +65,10 @@ export default function HomePage() {
       >
         <div className="absolute inset-0">
           <Image
-            src="/images/hero-home.jpg"
+            src="/images/hero-home.webp"
             alt="Consultorio reumatológico moderno en Monterrey — Dr. Hernán Vázquez Reumatólogo"
             fill
-            priority
+            preload
             className="object-cover object-center"
             sizes="100vw"
           />
@@ -196,9 +196,12 @@ export default function HomePage() {
                   Artritis y Dolor Articular
                 </h3>
                 <p className="text-muted text-sm leading-relaxed mb-5">
-                  Diagnóstico y tratamiento personalizado de artritis reumatoide, osteoartritis,
-                  gota y dolor articular crónico. Si tiene dolor que persiste más de seis semanas,
-                  la valoración reumatológica es el primer paso.
+                  Diagnóstico y tratamiento personalizado de{" "}
+                  <Link href="/enfermedades/artritis-reumatoide" className="text-primary hover:underline">
+                    artritis reumatoide
+                  </Link>
+                  , osteoartritis, gota y dolor articular crónico. Si tiene dolor que persiste más
+                  de seis semanas, la valoración reumatológica es el primer paso.
                 </p>
                 <BotonAgendar className="inline-flex items-center gap-2 text-primary text-sm font-semibold hover:gap-3 transition-all">
                   Agendar cita
@@ -227,8 +230,11 @@ export default function HomePage() {
                 </h3>
                 <p className="text-muted text-sm leading-relaxed mb-5">
                   El Dr. Vázquez está formado como internista y reumatólogo, lo que le permite
-                  manejar el compromiso multiorgánico del lupus, espondilitis anquilosante,
-                  síndrome de Sjögren y vasculitis.
+                  manejar el compromiso multiorgánico del{" "}
+                  <Link href="/enfermedades/lupus" className="text-primary hover:underline">
+                    lupus eritematoso sistémico
+                  </Link>
+                  , espondilitis anquilosante, síndrome de Sjögren y vasculitis.
                 </p>
                 <BotonAgendar className="inline-flex items-center gap-2 text-primary text-sm font-semibold hover:gap-3 transition-all">
                   Agendar cita
@@ -368,7 +374,15 @@ export default function HomePage() {
               <blockquote className="border-l-2 border-primary pl-5 text-blue-100/70 italic text-sm leading-relaxed mb-8">
                 &ldquo;Mi compromiso no termina en la consulta. El seguimiento continuo —antes,
                 durante y después— es lo que marca la diferencia en enfermedades crónicas
-                como la artritis o el lupus.&rdquo;
+                como la{" "}
+                <Link href="/enfermedades/artritis-reumatoide" className="text-blue-300 hover:underline">
+                  artritis reumatoide
+                </Link>{" "}
+                o el{" "}
+                <Link href="/enfermedades/lupus" className="text-blue-300 hover:underline">
+                  lupus
+                </Link>
+                .&rdquo;
               </blockquote>
 
               <BotonAgendar className="inline-flex items-center gap-3 bg-primary text-white font-semibold px-7 py-4 rounded-full cta-primary">
@@ -610,7 +624,7 @@ export default function HomePage() {
             Dar el primer paso
           </p>
           <h2 className="heading-display text-3xl md:text-5xl font-bold text-white mb-6">
-            ¿Tiene dolor en las articulaciones
+            ¿Tiene dolor en las articulaciones{" "}
             <br className="hidden md:block" />
             que no desaparece?
           </h2>
@@ -660,7 +674,15 @@ export default function HomePage() {
                 Médico Reumatólogo
               </p>
               <p className="text-white/50 text-sm leading-relaxed">
-                Especialista en artritis, lupus, fibromialgia y enfermedades autoinmunes.
+                Especialista en{" "}
+                <Link href="/enfermedades/artritis-reumatoide" className="hover:text-white underline-offset-2 hover:underline">
+                  artritis reumatoide
+                </Link>
+                ,{" "}
+                <Link href="/enfermedades/lupus" className="hover:text-white underline-offset-2 hover:underline">
+                  lupus
+                </Link>
+                , fibromialgia y enfermedades autoinmunes.
                 Certificado por el Colegio Mexicano de Reumatología. 12 años de
                 experiencia en Monterrey, Nuevo León.
               </p>

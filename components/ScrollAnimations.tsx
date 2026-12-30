@@ -1,14 +1,18 @@
 "use client"
 
 import { useEffect } from "react"
+import { usePathname } from "next/navigation"
 
 export default function ScrollAnimations() {
+  const pathname = usePathname()
+
   useEffect(() => {
     const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)")
     const isMobile = navigator.maxTouchPoints > 0 && window.innerWidth < 768
 
     // For mobile: opacity only (no transform, avoids jump on momentum scroll)
     if (isMobile) {
+      const observers: IntersectionObserver[] = []
       document.querySelectorAll("[data-reveal], [data-reveal-fast]").forEach((el) => {
         const observer = new IntersectionObserver(
           (entries) => {
@@ -25,6 +29,7 @@ export default function ScrollAnimations() {
           { threshold: 0.05 }
         )
         observer.observe(el)
+        observers.push(observer)
       })
 
       // Cards: just fade, no stagger on mobile
@@ -41,8 +46,9 @@ export default function ScrollAnimations() {
           { threshold: 0.05 }
         )
         observer.observe(el)
+        observers.push(observer)
       })
-      return
+      return () => observers.forEach((observer) => observer.disconnect())
     }
 
     // Desktop: full animations
@@ -109,7 +115,7 @@ export default function ScrollAnimations() {
       cardGridObs.disconnect()
       credObs.disconnect()
     }
-  }, [])
+  }, [pathname])
 
   return null
 }

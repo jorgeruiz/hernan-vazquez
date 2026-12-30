@@ -40,48 +40,15 @@ body {
 }
 
 /* ══════════════════════════════════════════════════════
-   HERO ENTRANCE — staggered, CSS-only
+   HERO — visible on first paint (no opacity/blur gate)
 ══════════════════════════════════════════════════════ */
 
-@keyframes heroFadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes heroFadeIn {
-  from { opacity: 0; }
-  to   { opacity: 1; }
-}
-
-.hero-eyebrow {
-  animation: heroFadeUp 0.65s var(--ease-out) both;
-  animation-delay: 80ms;
-}
-
-.hero-heading {
-  animation: heroFadeUp 0.75s var(--ease-out) both;
-  animation-delay: 180ms;
-}
-
-.hero-subtext {
-  animation: heroFadeUp 0.65s var(--ease-out) both;
-  animation-delay: 320ms;
-}
-
-.hero-cta {
-  animation: heroFadeUp 0.55s var(--ease-out) both;
-  animation-delay: 440ms;
-}
-
+.hero-eyebrow,
+.hero-heading,
+.hero-subtext,
+.hero-cta,
 .hero-trust {
-  animation: heroFadeIn 0.6s ease both;
-  animation-delay: 600ms;
+  opacity: 1;
 }
 
 /* ══════════════════════════════════════════════════════
@@ -349,14 +316,6 @@ body {
 ══════════════════════════════════════════════════════ */
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-eyebrow,
-  .hero-heading,
-  .hero-subtext,
-  .hero-cta,
-  .hero-trust {
-    animation: heroFadeIn 0.3s ease both;
-  }
-
   [data-reveal],
   [data-reveal-fast] {
     transform: none;
