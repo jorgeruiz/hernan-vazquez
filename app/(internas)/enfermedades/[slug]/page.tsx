@@ -15,6 +15,7 @@ import {
   getAllSlugs,
   getEnfermedadBySlug,
 } from "@/lib/enfermedades"
+import { canonicalUrl } from "@/lib/site"
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -33,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: enfermedad.titleTag,
     description: enfermedad.metaDescription,
     alternates: {
-      canonical: `/enfermedades/${enfermedad.slug}`,
+      canonical: canonicalUrl(`/enfermedades/${enfermedad.slug}`),
     },
     openGraph: {
       title: enfermedad.titleTag,

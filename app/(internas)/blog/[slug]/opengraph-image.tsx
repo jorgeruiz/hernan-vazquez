@@ -65,7 +65,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
           </span>
         </div>
         <span style={{ color: "rgba(255,255,255,0.3)", fontSize: "14px", marginTop: "8px" }}>
-          reumamonterrey.com/blog
+          www.reumamonterrey.com/blog
         </span>
       </div>
     ),

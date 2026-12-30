@@ -1,10 +1,13 @@
+import { SITE_URL } from "./site"
+
 export const physicianSchema = {
   "@context": "https://schema.org",
   "@type": ["Physician", "MedicalBusiness"],
   "name": "Dr. Hernán Vázquez González — Reumatólogo en Monterrey",
   "alternateName": "Hernan Vazquez Gonzalez Reumatologo",
   "description": "Médico reumatólogo certificado con 12 años de experiencia como reumatólogo y 14 como internista. Especialista en artritis, lupus, fibromialgia y enfermedades reumáticas en Monterrey.",
-  "url": "https://reumamonterrey.com",
+  "image": `${SITE_URL}/images/about-doctor.jpg`,
+  "url": SITE_URL,
   "telephone": "+52-81-8317-8342",
   "medicalSpecialty": "Rheumatology",
   "availableService": [
@@ -20,6 +23,34 @@ export const physicianSchema = {
     "addressRegion": "Nuevo León",
     "addressCountry": "MX"
   },
+  "location": [
+    {
+      "@type": "MedicalClinic",
+      "name": "Consultorio de Reumatología — Hospital Christus Muguerza Sur",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Carr. Nacional 6501, La Estanzuela, Piso 6, Consultorio 616",
+        "postalCode": "64988",
+        "addressLocality": "Monterrey",
+        "addressRegion": "Nuevo León",
+        "addressCountry": "MX"
+      },
+      "telephone": "+52-81-8317-8342"
+    },
+    {
+      "@type": "MedicalClinic",
+      "name": "Consultorio de Reumatología — CARE Medical Hub",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bolivia 103, Piso 12, Consultorio 14, Balcones de Galerías",
+        "postalCode": "64620",
+        "addressLocality": "Monterrey",
+        "addressRegion": "Nuevo León",
+        "addressCountry": "MX"
+      },
+      "telephone": "+52-81-8317-8342"
+    }
+  ],
   "areaServed": [
     { "@type": "City", "name": "Monterrey" },
     { "@type": "City", "name": "San Pedro Garza García" },
@@ -88,12 +119,12 @@ export const personSchema = {
   "honorificPrefix": "Dr.",
   "jobTitle": "Médico Reumatólogo",
   "description": "Médico reumatólogo certificado con 12 años de experiencia. Cirujano Partero egresado de la UANL, especialista en Medicina Interna y Reumatología por la UNAM. Certificado por el Colegio Mexicano de Reumatología. Tesorero de su Mesa Directiva.",
-  "url": "https://reumamonterrey.com",
+  "url": SITE_URL,
   "telephone": "+52-81-8317-8342",
   "worksFor": {
     "@type": "MedicalBusiness",
     "name": "Consultorio Dr. Hernán Vázquez González",
-    "url": "https://reumamonterrey.com"
+    "url": SITE_URL
   },
   "affiliation": [
     { "@type": "Organization", "name": "Colegio Mexicano de Reumatología" },
@@ -188,7 +219,7 @@ export const serviceSchemas = [
     "name": "Consulta de Reumatología en Monterrey",
     "description": "Valoración, diagnóstico y tratamiento de enfermedades reumáticas. Consulta presencial con el Dr. Hernán Vázquez González, reumatólogo certificado con 12 años de experiencia en Monterrey.",
     "relevantSpecialty": "Rheumatology",
-    "provider": { "@type": "Physician", "name": "Dr. Hernán Vázquez González", "url": "https://reumamonterrey.com" },
+    "provider": { "@type": "Physician", "name": "Dr. Hernán Vázquez González", "url": SITE_URL },
     "areaServed": ["Monterrey", "San Pedro Garza García"]
   },
   {
@@ -197,7 +228,7 @@ export const serviceSchemas = [
     "name": "Tratamiento de Artritis y Dolor Articular",
     "description": "Diagnóstico y manejo integral de artritis reumatoide, osteoartritis, gota, espondilitis y otras causas de dolor articular crónico.",
     "relevantSpecialty": "Rheumatology",
-    "provider": { "@type": "Physician", "name": "Dr. Hernán Vázquez González", "url": "https://reumamonterrey.com" },
+    "provider": { "@type": "Physician", "name": "Dr. Hernán Vázquez González", "url": SITE_URL },
     "areaServed": ["Monterrey", "San Pedro Garza García", "Zona Citrícola de Nuevo León"]
   }
 ]

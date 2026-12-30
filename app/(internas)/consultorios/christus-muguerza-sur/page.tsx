@@ -5,13 +5,14 @@ import WhatsAppCTA from "@/components/WhatsAppCTA"
 import BotonAgendar from "@/components/BotonAgendar"
 import { JsonLd } from "@/components/JsonLd"
 import { buildClinicSchema } from "@/lib/internal-schemas"
+import { canonicalUrl } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Reumatólogo en Christus Muguerza Sur | Dr. Hernán Vázquez González",
   description:
     "Consulta de reumatología en Hospital Christus Muguerza Sur, Carr. Nacional 6501, La Estanzuela, Piso 6, Consultorio 616, Monterrey. Único reumatólogo en la zona sur. Tel. 81 8317 8342.",
   alternates: {
-    canonical: "/consultorios/christus-muguerza-sur",
+    canonical: canonicalUrl("/consultorios/christus-muguerza-sur"),
   },
   openGraph: {
     title: "Reumatólogo en Christus Muguerza Sur | Dr. Hernán Vázquez González",

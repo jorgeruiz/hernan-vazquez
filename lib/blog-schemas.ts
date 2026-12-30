@@ -1,6 +1,7 @@
 import type { BlogFrontmatter } from "./blog"
+import { SITE_URL } from "./site"
 
-const BASE_URL = "https://reumamonterrey.com"
+const BASE_URL = SITE_URL
 
 export function buildArticleSchema(post: BlogFrontmatter) {
   return {

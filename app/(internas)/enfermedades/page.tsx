@@ -3,13 +3,14 @@ import Link from "next/link"
 import Breadcrumbs from "@/components/Breadcrumbs"
 import WhatsAppCTA from "@/components/WhatsAppCTA"
 import { enfermedades } from "@/lib/enfermedades"
+import { canonicalUrl } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "Enfermedades Reumáticas | Dr. Hernán Vázquez González — Reumatólogo Monterrey",
+  title: "Enfermedades Reumáticas | Dr. Hernán Vázquez González",
   description:
     "Información sobre artritis reumatoide, lupus, fibromialgia, gota, osteoporosis, espondilitis anquilosante y artrosis. Diagnóstico y tratamiento en Monterrey.",
   alternates: {
-    canonical: "/enfermedades",
+    canonical: canonicalUrl("/enfermedades"),
   },
   openGraph: {
     title: "Enfermedades Reumáticas | Dr. Hernán Vázquez González",

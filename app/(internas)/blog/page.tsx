@@ -3,12 +3,13 @@ import Link from "next/link"
 import Image from "next/image"
 import Breadcrumbs from "@/components/Breadcrumbs"
 import { getAllPosts, getCategories } from "@/lib/blog"
+import { canonicalUrl } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Blog de Reumatología | Dr. Hernán Vázquez González — Reumatólogo Monterrey",
   description:
     "Artículos sobre enfermedades reumáticas, síntomas articulares y cuándo consultar al reumatólogo. Información revisada por el Dr. Hernán Vázquez González.",
-  alternates: { canonical: "/blog" },
+  alternates: { canonical: canonicalUrl("/blog") },
   openGraph: {
     title: "Blog de Reumatología | Dr. Hernán Vázquez González",
     description:

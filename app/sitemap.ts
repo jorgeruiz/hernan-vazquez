@@ -1,8 +1,9 @@
 import { MetadataRoute } from "next"
 import { getAllSlugs } from "@/lib/enfermedades"
 import { getAllSlugs as getAllBlogSlugs } from "@/lib/blog"
+import { SITE_URL } from "@/lib/site"
 
-const BASE = "https://reumamonterrey.com"
+const BASE = SITE_URL
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()

@@ -6,13 +6,14 @@ import WhatsAppCTA from "@/components/WhatsAppCTA"
 import BotonAgendar from "@/components/BotonAgendar"
 import { JsonLd } from "@/components/JsonLd"
 import { buildDoctorPageSchema } from "@/lib/internal-schemas"
+import { canonicalUrl } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Dr. Hernán Vázquez González — Reumatólogo en Monterrey",
   description:
     "Médico reumatólogo certificado en Monterrey. 12 años como reumatólogo y 14 como internista. Certificado por el Colegio Mexicano de Reumatología. Cédulas 5563127, 7440332, 09076347.",
   alternates: {
-    canonical: "/dr-hernan-vazquez-gonzalez",
+    canonical: canonicalUrl("/dr-hernan-vazquez-gonzalez"),
   },
   openGraph: {
     title: "Dr. Hernán Vázquez González — Reumatólogo en Monterrey",
@@ -80,10 +81,10 @@ export default function DoctorPage() {
           />
           <div className="flex-1">
             <h1 className="text-3xl sm:text-4xl font-bold text-navy heading-display">
-              Dr. Hernán Vázquez González
+              Dr. Hernán Vázquez González — Reumatólogo en Monterrey
             </h1>
             <p className="text-primary font-semibold text-lg mt-2">
-              Reumatólogo en Monterrey
+              Certificado por el Colegio Mexicano de Reumatología
             </p>
             <p className="text-muted mt-4 text-base leading-relaxed">
               Médico reumatólogo certificado por el Colegio Mexicano de
