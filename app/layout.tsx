@@ -19,6 +19,7 @@ const jakarta = Plus_Jakarta_Sans({
   weight: ["400", "500", "600", "700"],
   variable: "--font-jakarta",
   display: "swap",
+  preload: true,
 })
 
 export const metadata: Metadata = {
@@ -82,7 +83,7 @@ export default function RootLayout({
         {/* Meta Pixel (Facebook) */}
         <Script
           id="meta-pixel"
-          strategy="beforeInteractive"
+          strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: `!function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -113,7 +114,7 @@ fbq('track', 'PageView');`,
         {/* Google Tag Manager */}
         <Script
           id="gtm"
-          strategy="beforeInteractive"
+          strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -126,11 +127,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         {/* Google Ads (AW-16494564617) */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=AW-16494564617"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
         <Script
           id="gads-config"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-16494564617');`,
           }}
@@ -139,11 +140,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         {/* GA4 (G-JB4CFZ4QJL) */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-JB4CFZ4QJL"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
         <Script
           id="ga4-config"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JB4CFZ4QJL');`,
           }}

@@ -59,7 +59,21 @@ export default function ConsultoriosPage() {
           </Link>{" "}
           atiende en dos consultorios en Monterrey, cubriendo la zona sur y la
           zona de Galerías para que acceda a atención reumatológica
-          especializada cerca de usted.
+          especializada cerca de usted. En ambos consultorios ofrece{" "}
+          <Link
+            href="/enfermedades/artritis-reumatoide"
+            className="text-primary font-medium hover:underline"
+          >
+            tratamiento de artritis reumatoide en Monterrey
+          </Link>{" "}
+          y atención de{" "}
+          <Link
+            href="/enfermedades/lupus"
+            className="text-primary font-medium hover:underline"
+          >
+            lupus eritematoso sistémico
+          </Link>
+          .
         </p>
       </header>
 

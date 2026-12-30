@@ -1,10 +1,11 @@
 "use client"
 
-import { useState } from "react"
+import { useState, type ReactNode } from "react"
+import Link from "next/link"
 
 interface FAQItem {
   question: string
-  answer: string
+  answer: ReactNode
 }
 
 const faqs: FAQItem[] = [
@@ -15,8 +16,22 @@ const faqs: FAQItem[] = [
   },
   {
     question: "¿Qué enfermedades trata un reumatólogo?",
-    answer:
-      "Un reumatólogo trata enfermedades que afectan articulaciones, huesos, tendones, ligamentos y músculos, incluyendo artritis reumatoide, lupus eritematoso sistémico, osteoporosis, fibromialgia, espondilitis anquilosante, artritis psoriásica, síndrome de Sjögren, vasculitis y artrosis. También maneja condiciones como hernias de disco, gonartrosis, coxartrosis y dolor de hombro de origen articular.",
+    answer: (
+      <>
+        Un reumatólogo trata enfermedades que afectan articulaciones, huesos, tendones, ligamentos y
+        músculos, incluyendo{" "}
+        <Link href="/enfermedades/artritis-reumatoide" className="text-primary hover:underline">
+          artritis reumatoide
+        </Link>
+        ,{" "}
+        <Link href="/enfermedades/lupus" className="text-primary hover:underline">
+          lupus eritematoso sistémico
+        </Link>
+        , osteoporosis, fibromialgia, espondilitis anquilosante, artritis psoriásica, síndrome de
+        Sjögren, vasculitis y artrosis. También maneja condiciones como hernias de disco,
+        gonartrosis, coxartrosis y dolor de hombro de origen articular.
+      </>
+    ),
   },
   {
     question: "¿Dónde tiene consultorio el Dr. Hernán Vázquez González en Monterrey?",
@@ -35,8 +50,17 @@ const faqs: FAQItem[] = [
   },
   {
     question: "¿El dolor en las articulaciones por la mañana es signo de artritis?",
-    answer:
-      "La rigidez y el dolor articular al despertar —especialmente si dura más de 30 minutos— es uno de los síntomas más característicos de la artritis reumatoide y otras enfermedades inflamatorias. Si este síntoma es recurrente, se recomienda consultar con un reumatólogo para descartar una enfermedad autoinmune activa.",
+    answer: (
+      <>
+        La rigidez y el dolor articular al despertar —especialmente si dura más de 30 minutos— es uno
+        de los síntomas más característicos de la{" "}
+        <Link href="/enfermedades/artritis-reumatoide" className="text-primary hover:underline">
+          artritis reumatoide
+        </Link>{" "}
+        y otras enfermedades inflamatorias. Si este síntoma es recurrente, se recomienda consultar
+        con un reumatólogo para descartar una enfermedad autoinmune activa.
+      </>
+    ),
   },
   {
     question: "¿Cómo es el proceso de atención con el Dr. Hernán Vázquez?",
@@ -96,9 +120,9 @@ export default function FAQAccordion() {
               className={`faq-content ${isOpen ? "open" : ""}`}
             >
               <div className="faq-inner">
-                <p className="pb-5 text-muted leading-relaxed text-sm md:text-base pr-8">
+                <div className="pb-5 text-muted leading-relaxed text-sm md:text-base pr-8">
                   {faq.answer}
-                </p>
+                </div>
               </div>
             </div>
           </div>

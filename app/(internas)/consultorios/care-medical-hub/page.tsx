@@ -66,6 +66,15 @@ export default function CareMedicalHubPage() {
           zona de Galerías Monterrey. Este consultorio ofrece atención
           especializada en enfermedades reumáticas y autoinmunes para pacientes
           de San Pedro Garza García, San Jerónimo, Valle Oriente y zonas aledañas.
+          En este consultorio atiende{" "}
+          <Link href="/enfermedades/artritis-reumatoide" className="text-primary font-medium hover:underline">
+            artritis reumatoide
+          </Link>{" "}
+          y{" "}
+          <Link href="/enfermedades/lupus" className="text-primary font-medium hover:underline">
+            lupus eritematoso sistémico
+          </Link>
+          .
         </p>
 
         {/* Datos de contacto */}

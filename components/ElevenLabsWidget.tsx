@@ -36,7 +36,7 @@ export default function ElevenLabsWidget() {
       <div ref={ref} />
       <Script
         src="https://unpkg.com/@elevenlabs/convai-widget-embed"
-        strategy="afterInteractive"
+        strategy="lazyOnload"
         onLoad={handleLoad}
       />
     </>

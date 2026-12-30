@@ -69,6 +69,15 @@ export default function MuguerzaSurPage() {
           en esta unidad, lo que permite a los pacientes de Carretera Nacional,
           Cumbres, Valle Alto y zonas aledañas acceder a atención
           reumatológica especializada sin desplazarse al centro de la ciudad.
+          Aquí ofrece{" "}
+          <Link href="/enfermedades/artritis-reumatoide" className="text-primary font-medium hover:underline">
+            tratamiento de artritis reumatoide en Monterrey
+          </Link>{" "}
+          y seguimiento de{" "}
+          <Link href="/enfermedades/lupus" className="text-primary font-medium hover:underline">
+            lupus eritematoso sistémico
+          </Link>
+          .
         </p>
 
         {/* Datos de contacto */}
